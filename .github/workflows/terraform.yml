@@ -33,7 +33,7 @@ jobs:
           az login \
             --service-principal \
             --username "6516636d-d566-4c8f-81b0-7cad009a9623" \
-            --password "7892f2a7-7489-455d-994f-84155445d7ef" \
+            --password "Cug8Q~2hZ3g1rwYwT~kDxA8tJsSAkLjAq93qeaZ1" \
             --tenant "8b244074-9819-4f7f-835d-3cf7a518454f"
 
       - name: Set Azure Subscription
@@ -82,7 +82,7 @@ jobs:
             --service-principal \
             --service-principal \
             --username "6516636d-d566-4c8f-81b0-7cad009a9623" \
-            --password "7892f2a7-7489-455d-994f-84155445d7ef" \
+            --password "Cug8Q~2hZ3g1rwYwT~kDxA8tJsSAkLjAq93qeaZ1" \
             --tenant "8b244074-9819-4f7f-835d-3cf7a518454f"
 
       - name: Set Azure Subscription
